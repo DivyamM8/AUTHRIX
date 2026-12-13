@@ -39,3 +39,6 @@ pytest
 
 ## Third-party libraries
 Bundled in `static/vendor/` with their licenses: Bootstrap 5.3.8 (MIT), Bootstrap Icons 1.13.1 (MIT), zxcvbn 4.4.2 (MIT).
+
+## License
+MIT, see [LICENSE](LICENSE). The bundled libraries above keep their own licenses.
