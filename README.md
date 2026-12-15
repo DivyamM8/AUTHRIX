@@ -1,4 +1,9 @@
-# Authrix Password Manager
+<h1 align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/logo/logo-dark.svg">
+    <img src="docs/logo/logo-light.svg" alt="Authrix Password Manager" height="100">
+  </picture>
+</h1>
 
 A secure, user-friendly password manager web app built with Flask (Python), SQLite, and Bootstrap.
 
